@@ -1,0 +1,10 @@
+Bash
+
+pip install pytchat google-api-python-client rich tqdm
+
+
+
+Paste a YouTube URL into YOUTUBE_VIDEO_URL
+For live streams → it grabs chat in real-time (press Ctrl+C when ready)
+For regular videos → get a free YouTube API key and paste it
+Run: python wonder_wheel.py
